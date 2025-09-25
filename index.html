@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Validador de DNI español</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/styles.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container-main">
+            <h1>Validador de DNI</h1>
+            <form id="dniForm">
+                <label for="numero">Introduce el numero de tu DNI</label>
+                <input type="number" id="numero" min="10000000" max="99999999" required>
+
+                <label for="Letra">Introduce la letra de tu DNI</label>
+                <input type="text" id="letra" maxlength="1" pattern="[A-Za-z]" required>
+
+                <button type="submit">Validar</button>
+            </form>
+            
+            <p id="resultado"></p>
+
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
